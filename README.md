@@ -1,14 +1,7 @@
-# Switch ペルソナ5 スクランブル ザ ファントム ストライカーズ v1.0.1 SXOS Cheats
+# Switch ペルソナ5 スクランブル ザ ファントム ストライカーズ Cheats
 ![Github latest downloads](https://img.shields.io/github/downloads/Ruimusume/P5S/total.svg)
 
-by 露易娘 Ruimusume</br>
-日站博客：http://ruisan.blog.jp/</br>
-微博：https://weibo.com/ruisan</br>
-
-Switch ペルソナ5 スクランブル ザ ファントム ストライカーズ SXOS Cheats 金手指</br>
-Switch ペルソナ5 スクランブル SXOS Cheats 金手指</br>
-Switch 女神异闻录5 乱战 SXOS Cheats 金手指</br>
-Switch 女神异闻录5S SXOS Cheats 金手指</br>
+Switch ペルソナ5 スクランブル ザ ファントム ストライカーズ SXOS Cheats</br>
 
 TID:01001C400E9D8000</br>
 BID:3f57f096b84c7cfb</br>
